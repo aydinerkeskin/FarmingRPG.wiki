@@ -6,3 +6,12 @@
    * **equippedItem** isminde obje oluşturup, "Sprite Renderer -> Additional Settings" dan "Sorting Layer": "Instances", "Order in Layer": 5 olarak ayarlıyoruz. "Transparent16x16" sprite'ını seçiyoruz.
    * **tool** isminde obje oluşturup, "Sprite Renderer -> Additional Settings" dan "Sorting Layer": "Instances", "Order in Layer": 6 olarak ayarlıyoruz. "Transparent16x16" sprite'ını seçiyoruz.
    * **toolEffect** isminde obje oluşturup, "Sprite Renderer -> Additional Settings" dan "Sorting Layer": "Instances", "Order in Layer": 7 olarak ayarlıyoruz. "Transparent16x16" sprite'ını seçiyoruz.
+
+* "Player" objesine "Rigidbody 2D" bileşeni ekliyoruz ve aşağıdaki ayarları set ediyoruz.
+   * "Angular Drag": 0
+   * "Gravity Scale": 0
+   * "Collision Detection": Continuous
+   * "Interpolate": Interpolate
+   * "Constraints -> Freeze Rotation: Z"
+
+* "Player" objesine "Sorting Group" bileşenini ekliyoruz. "Sorting Layer": "Instances", "Order in Layer": 0 olarak ayarlıyoruz. 
